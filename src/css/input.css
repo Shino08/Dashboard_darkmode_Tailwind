@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer base{
+    h1, h2, h3, h4{
+        @apply font-bold;
+    }
+}
+@layer components{
+    .card-stats{
+        @apply grid grid-cols-[min-content_max-content] grid-rows-[min-content_max-content] justify-between items-center gap-y-12 content-center;
+    }
+}
